@@ -55,4 +55,5 @@
     006 Ajouter un évènements global
     007 Appeler une API
     008 Utiliser un observateur
-    009 
+    009 Utiliser setinterval
+    010
