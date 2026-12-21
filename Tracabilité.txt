@@ -57,4 +57,5 @@
     008 Utiliser un observateur
     009 Utiliser setinterval
     010 Sélectionner plusieurs éléments statiques
-    011
+    011 Sélectionner une liste dynamique
+    012
