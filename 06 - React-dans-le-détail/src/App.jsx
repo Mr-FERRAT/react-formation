@@ -1,4 +1,4 @@
-import Container from "./lessons/8.Utiliser-setInterval/Container"
+import Container from "./lessons/9.Sélectionner-un-tableau-d'éléments/Container"
 
 function App() {
 

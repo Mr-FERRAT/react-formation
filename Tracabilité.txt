@@ -56,4 +56,5 @@
     007 Appeler une API
     008 Utiliser un observateur
     009 Utiliser setinterval
-    010
+    010 Sélectionner plusieurs éléments statiques
+    011
