@@ -60,4 +60,5 @@
     011 Sélectionner une liste dynamique
     012 Comprendre les props.children
     013 Utiliser memo et useCallback()
-    014
+    014 Le hook useMemo
+    015
