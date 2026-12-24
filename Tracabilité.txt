@@ -59,4 +59,5 @@
     010 Sélectionner plusieurs éléments statiques
     011 Sélectionner une liste dynamique
     012 Comprendre les props.children
-    013
+    013 Utiliser memo et useCallback()
+    014

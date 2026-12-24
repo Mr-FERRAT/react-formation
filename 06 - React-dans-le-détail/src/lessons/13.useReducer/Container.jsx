@@ -1,7 +1,9 @@
+import Card from "./Card"
 export default function Container() {
 
-  return <div>
-    <h1>Valeur du compteur : </h1>
-
+  return (
+  <div>
+    <Card txt={"test"}/>
   </div>
+  )
 }
