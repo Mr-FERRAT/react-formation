@@ -61,4 +61,5 @@
     012 Comprendre les props.children
     013 Utiliser memo et useCallback()
     014 Le hook useMemo
-    015
+    015 Comprendre useReducer
+    016 
