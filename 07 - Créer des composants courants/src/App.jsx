@@ -1,4 +1,4 @@
-import Tabs from "./lessons/2.Coder-des-onglets/Tabs"
+import Navbar from "./lessons/3.Coder-une-navbar/Navbar"
 
 function App() {
 
@@ -7,7 +7,8 @@ function App() {
       {/* Section 01 */}
       {/* <ModalButton/> */}
       {/* Section 02 */}
-      <Tabs />
+      {/* <Tabs /> */}
+      <Navbar />
     </div>
   )
 }
