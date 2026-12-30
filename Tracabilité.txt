@@ -70,4 +70,5 @@
     002 Créer un système d'onglets
     003 Coder un navbar responsive
     004 Mise en place d'un système de validations
-    005 
+    005 Controler les imputs
+    006 
