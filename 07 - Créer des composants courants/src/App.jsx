@@ -1,4 +1,5 @@
-import Navbar from "./lessons/3.Coder-une-navbar/Navbar"
+import Validation from "./lessons/4.Validation/Validation"
+import Navbar from "./lessons/4.Validation/Validation"
 
 function App() {
 
@@ -8,7 +9,8 @@ function App() {
       {/* <ModalButton/> */}
       {/* Section 02 */}
       {/* <Tabs /> */}
-      <Navbar />
+      {/* <Navbar /> */}
+      <Validation />
     </div>
   )
 }
