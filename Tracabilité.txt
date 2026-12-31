@@ -72,3 +72,5 @@
     004 Mise en place d'un système de validations
     005 Controler les imputs
     006 Créer les conditions de validation
+    007 Montrer les messages d'erreur
+08 - 
