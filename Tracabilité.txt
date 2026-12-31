@@ -71,4 +71,4 @@
     003 Coder un navbar responsive
     004 Mise en place d'un système de validations
     005 Controler les imputs
-    006 
+    006 Créer les conditions de validation

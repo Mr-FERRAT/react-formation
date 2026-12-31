@@ -14,13 +14,56 @@ export default function Validation (){
         password: false,
         passwordConfirmation: false
     })
-    console.log(inputsStates)
+
     function handleSubmit(e){
         e.preventDefault()
+
+        if(validationCheck()){
+            console.log("Envoi du formulaire")
+        }
+
     }
     
+    
+    function validationCheck(){
+        const areValid = {
+            pseudo: false,
+            password: false,
+            passwordConfirmation: false
+        }
+
+        if(inputsStates.pseudo.length < 3 || inputsStates.pseudo.length > 64){
+            setShowValidation(state => ({...state, pseudo: true}))
+        }
+        else{
+            areValid.pseudo = true
+            setShowValidation(state => ({...state,pseudo: false}))
+        }
+
+        if(inputsStates.password.length < 6 || !/\d/.test(inputsStates.password)){
+            setShowValidation(state => ({...state, password: true}))
+        }
+        else {
+            areValid.password = true
+            setShowValidation(state => ({...state, password: false}))
+        }
+
+        if(inputsStates.passwordConfirmation !== inputsStates.password){
+            setShowValidation(state => ({...state, passwordConfirmation: true}))
+        }
+        else {
+            areValid.passwordConfirmation = true
+            setShowValidation(state => ({...state, passwordConfirmation: false}))
+        }
+
+        console.log(areValid)
+    }
+
+    
     return(
-        <form action="" className="max-w-xl mx-auto border p-10 rounded">
+        <form
+        onSubmit={handleSubmit}
+        action="" className="max-w-xl mx-auto border p-10 rounded">
             <p className="text-slate-100 text-xl mb-6">Créer votre nom d'utilisateur et votre mot de passe</p>
             <Pseudo 
             inputsStates={inputsStates}
